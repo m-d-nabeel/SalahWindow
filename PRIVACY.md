@@ -39,7 +39,7 @@ Salah Window works entirely on your phone. Your prayers, notes and reflections (
 #### 4. Your records, backups and files
 - **Storage:** your prayer logs, notes, reflections and settings are kept in the app's private storage on your phone (a Room database and DataStore preferences). They are sandboxed — other apps cannot read them — but not separately encrypted.
 - **Android system backup is off.** `android:allowBackup` is `false`, and the backup rules exclude everything from both cloud backup and phone-to-phone transfer, so Android does not copy your records off the phone.
-- **Backups you make:** you can export a backup file, or turn on automatic backups, to a folder you choose with Android's file picker. The app writes only to that folder. If you pick a folder that a cloud service syncs (such as Google Drive), that service uploads the file under its own terms — this is the only way your records can leave the phone, and only if you choose it.
+- **Backups you make:** you can export a backup file, or turn on automatic backups, to a folder you choose with Android's file picker. The app writes only to that folder, and the only files it ever removes there are its own older dated automatic backups (it keeps a history: every day of the last week, then one per week, month and year); backups you saved by name are never removed. If you pick a folder that a cloud service syncs (such as Google Drive), that service uploads the file under its own terms — this is the only way your records can leave the phone, and only if you choose it.
 - **Files you pick:** the app reads a file only when you choose it — a backup to restore, or an audio file to use as your alarm sound. It cannot see any other files on your phone.
 
 ---
