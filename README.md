@@ -26,12 +26,13 @@ Install notes:
 - **Deadline defense** — alerts when a prayer's time starts, 20 and 10 minutes before it ends (the last one a ringing alarm), and when it has ended. Mark **Prayed** or **In Jama'ah** straight from the notification.
 - **Honest log** — On Time / Late / Missed / Qada, Jama'ah and Rawatib, on a Hijri month grid; optional day notes and Muḥāsabah reflection; weekly and monthly reports. No scores, points or streaks.
 - **Prayer Times** — the day's timetable under a sky that follows the sun (or a deeper sky, in Settings), with Qibla, sunrise and Qiyam times. Share today's timetable, or Ramadan's Suhoor and Iftar times as an image.
-- **Places** — detect your location with one tap, or search 170,000+ towns built into the app. Save places and switch between them in one tap; keep a list of your mosques with their jama'ah times.
+- **Places** — detect your location with one tap, or search 170,000+ towns built into the app. Save places and switch between them in one tap; keep a list of your mosques with their jama'ah and Jumu'ah times.
+- **Fridays** (optional, off by default) — the day's sunnahs as small circles on Home, each in its time: ghusl, Sūrat al-Kahf, coming early to Jumu'ah, salawāt, du'ā' in the last hour. Tap one when it's done; nothing is counted. Optional reminders to leave for Jumu'ah, for al-Kahf and for the last hour.
 - **Travel mode** (Qasr), **exemption** (pauses alarms for menstruation / postpartum), and an optional **night prayer** reminder.
 - **Widgets** — Ends In, Today's five prayers, and Prayer Times in two sizes.
 - **Alarm sounds** — recorded sounds (birdsong, rooster, rising chime, alarm clock), vibrate, silent, a phone alarm sound or your own file. No musical Adhan.
 - **Hadith** — short Sahih / Hasan narrations and Qur'an verses with their sources, matched to the moment.
-- **Backups** — to a folder you choose, by hand or automatically once a day; restore with one-tap undo.
+- **Backups** — to a folder you choose, by hand or automatically once a day; restore with one-tap undo. Automatic backups keep a history (every day of the last week, then one a week, a month and a year); backups you save by name are never removed.
 - Geometric UI only (no animate beings in icons).
 
 ## Privacy
