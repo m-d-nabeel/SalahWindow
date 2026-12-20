@@ -1,6 +1,6 @@
 # Privacy Policy for Salah Window
 
-**Last Updated:** November 21, 2026  
+**Last Updated:** December 18, 2026  
 **Application:** Salah Window (`com.salahtracker`)  
 **Developer:** Nabeel  
 **Contact:** [GitHub Issues](https://github.com/m-d-nabeel/SalahWindow/issues)  
@@ -21,7 +21,7 @@ Salah Window works entirely on your phone. Your prayers, notes and reflections (
 
 #### 1. Location (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`)
 - **Purpose:** your latitude and longitude, to calculate prayer times and the Qibla direction.
-- **When:** only when you tap *Detect current location*. The app never reads your location in the background and does not request background location. You can search for a place or enter coordinates instead of granting the permission at all.
+- **When:** when you tap *Detect current location*, and — only if you have allowed location — each time you open the app, so your prayer times follow you when you move to another town (you can undo the switch). That check uses the position your phone already has or asks Wi-Fi and mobile signal once, never GPS, and only while the app is open on screen. The app never reads your location in the background and does not request background location. You can search for a place or enter coordinates instead of granting the permission at all.
 - **Precise or approximate — your choice:** Android lets you pick either when it asks. Both work. Precise lets the app use GPS when there is no Wi-Fi or mobile signal (for example outdoors without data); approximate relies on Wi-Fi or mobile signal.
 - **Kept to about 1 km:** whichever you choose, the app rounds the position to about 1 km before keeping it — that moves a prayer time by a second or two, and your stored settings and backups never hold your exact spot.
 - **Handling:** Android's own location service works out the position under your phone's location settings. The app stores the rounded coordinates and the name of your place in its private storage on your phone and never transmits them.
